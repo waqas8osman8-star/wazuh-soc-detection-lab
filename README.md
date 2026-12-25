@@ -187,6 +187,3 @@ Every screenshot below, in order, with what it shows. Full size versions are in 
 - The password guessing Atomic tests needed Active Directory, Azure, or ESXi. I simulated failed logons locally and documented the result as partial instead of claiming a detection I did not get.
 - I almost saved the Python script with a trailing dot in the filename, triage.py. instead of triage.py. Caught it before running.
 
-## How this was made
-
-I followed a lab guide and used AI assistance to walk through the steps, explain what each part does, and draft this writeup. I ran every command, attack, and check myself in my own VMs, and every result above is what actually happened, including the partial detection.
